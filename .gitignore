@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+.vs/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+Properties/PublishProfiles/
+**/Properties/PublishProfiles/
+*.pfx
+*.snk

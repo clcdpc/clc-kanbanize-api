@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<RootNamespace>Clc.Kanbanize</RootNamespace>
+		<PackageId>Clc.Kanbanize.Api</PackageId>
+		<Company>Central Library Consortium, Michael Fields</Company>
+		<Title>CLC Kanbanize REST API Client</Title>
+		<Description>Helper library for consuming the kanbanize API</Description>
+		<PackageTags>clc; kanbanize</PackageTags>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
+		<IncludeSymbols>True</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+		<Version>2.0.0</Version>
+		<PackageReleaseNotes>This release requires .NET 10 or later. CreateCard accepts a separate API key through the client constructor or CardCreateApiKey setting. An omitted or blank key uses the primary API key.</PackageReleaseNotes>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="../README.md" Pack="true" PackagePath="/" />
+		<PackageReference Include="Clc.Rest.Client" Version="2.0.9" />
+	</ItemGroup>
+
+</Project>
